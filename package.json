@@ -41,7 +41,7 @@
 		"@tiptap/starter-kit": "3.20.2",
 		"agents": "0.28.1",
 		"ai": "^6.0.116",
-		"dompurify": "^3.3.3",
+		"dompurify": "^3.5.0",
 		"drizzle-orm": "^0.45.1",
 		"hono": "^4.7.11",
 		"isbot": "^5.1.27",
@@ -50,19 +50,21 @@
 		"react": "^19.1.0",
 		"react-dom": "^19.1.0",
 		"react-markdown": "^10.1.0",
-		"react-router": "^7.5.3",
+		"react-router": "^7.18.5",
 		"remark-gfm": "^4.0.1",
 		"workers-ai-provider": "^3.1.2",
 		"zod": "^4.6.7",
 		"zustand": "^5.0.12"
 	},
-	"//": "Force proxy-addr >= 2.0.8 for GHSA-jqcg-44mw-7w3h. @modelcontextprotocol/sdk still depends on express, which asks for proxy-addr ^2.0.7. Force tinypool 2.2.0 for GHSA-5gmw-xhrv-c9v3 / GHSA-85c8-ppgw-ccpr. vitest@3 still asks for tinypool ^1.1.1.",
+	"//": "Force proxy-addr >= 2.0.8 for GHSA-jqcg-44mw-7w3h. @modelcontextprotocol/sdk still depends on express, which asks for proxy-addr ^2.0.7. Force tinypool 2.2.0 for GHSA-5gmw-xhrv-c9v3 / GHSA-85c8-ppgw-ccpr. vitest@3 still asks for tinypool ^1.1.1. Force cross-spawn ^7.1.0 for GHSA-ghv9-86vm-4v8m (MCP SDK still asks for ^7.0.5). Force ws >= 8.23.0 because @cloudflare/vite-plugin and miniflare pin 8.18.0.",
 	"overrides": {
 		"@cloudflare/kumo": {
 			"zod": "$zod"
 		},
 		"proxy-addr": ">=2.0.8",
 		"tinypool": "2.2.0",
+		"cross-spawn": "^7.1.0",
+		"ws": ">=8.23.0",
 		"@tiptap/core": "3.20.2",
 		"@tiptap/pm": "3.20.2",
 		"@tiptap/extensions": "3.20.2",
@@ -91,7 +93,7 @@
 	"devDependencies": {
 		"@cloudflare/vite-plugin": "^1.0.12",
 		"@cloudflare/workers-types": "^4.20251128.0",
-		"@react-router/dev": "^7.5.3",
+		"@react-router/dev": "^7.18.5",
 		"@tailwindcss/vite": "^4.1.4",
 		"@types/dompurify": "^3.0.5",
 		"@types/node": "^20.19.37",
